@@ -1,0 +1,13 @@
+langgraph
+langgraph-checkpoint-postgres
+langchain
+langchain-core
+langchain-groq
+langchain-community
+psycopg[binary]
+psycopg_pool
+python-dotenv
+tavily-python
+requests
+streamlit
+pydantic
